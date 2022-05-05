@@ -19,12 +19,12 @@ This page displays all* of the teams that competed in the Euro Championship, wit
 
 _*As per mention in the previous section, due to CORS policy errors, not all the teams would be shown_
 
-#Fixtures Page
+# Fixtures Page
 ![Fixtures page of the app](https://i.imgur.com/9P52IRW.png)
 
 This page displays the latest 10 fixtures from the Championship, with the team logo, name from both home and away teams as well as the score of the match itself.
 
-#Favourites Page
+# Favourites Page
 ![Favourites page of the app](https://i.imgur.com/kLLmlCc.png)
 
 This page displays the same feature as the leaderboard page, but with the teams that the user wanted to save earlier in the leaderboard page. The user can remove the team from this page by pressing the crossed heart icon to remove the team. If there's no teams in the list, nothing, except the headings will be displayed.
